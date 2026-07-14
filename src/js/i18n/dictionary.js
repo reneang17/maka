@@ -59,7 +59,7 @@ export const translations = {
     "voice_araceli": { es: "Gracias Vivi por compartirnos tu voz", en: "Thank you Vivi for sharing your voice" },
     "test_back": { es: "← Volver al inicio", en: "← Back to home" },
     "google_reviews_label": { es: "Reseñas de Google", en: "Google Reviews" },
-    "google_reviews_count": { es: "Basado en 19 reseñas", en: "Based on 19 reviews" },
+    "google_reviews_count": { es: "Basado en 22 reseñas", en: "Based on 22 reviews" },
     "google_reviews_cta": { es: "Ver reseñas", en: "View reviews" },
     "audio_invite_title": { es: "Te invitamos a escuchar", en: "We invite you to listen" },
     "audio_invite_subtitle": { es: "testimonios de nuestras alumnas y alumnos", en: "testimonials from our students" },
