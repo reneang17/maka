@@ -20,7 +20,7 @@
 
     <!-- Navegación -->
     <nav class="fixed w-full z-50 transition-all duration-300 bg-oaxaca-cream/95 backdrop-blur-sm border-b border-oaxaca-wood/10 shadow-sm" id="navbar">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative">
             <div class="flex justify-between items-center h-20 md:h-24 lg:h-28">
                 <!-- Logo -->
                 <div class="flex-shrink-0 flex items-center cursor-pointer group" data-link="home">
@@ -44,24 +44,26 @@
 
                 <!-- Mobile Menu Button -->
                 <div class="md:hidden flex items-center">
-                    <button id="mobile-menu-btn" class="text-oaxaca-wood hover:text-oaxaca-clay focus:outline-none">
+                    <button id="mobile-menu-btn" class="text-oaxaca-wood hover:text-oaxaca-clay focus:outline-none p-2 rounded-lg hover:bg-oaxaca-wood/5 transition">
                         <i class="fas fa-bars text-2xl"></i>
                     </button>
                 </div>
             </div>
-        </div>
-        
-        <!-- Mobile Menu Panel -->
-        <div id="mobile-menu" class="hidden md:hidden bg-oaxaca-cream absolute w-full border-b border-oaxaca-wood/10 shadow-lg">
-            <div class="px-4 pt-2 pb-6 space-y-4 text-center flex flex-col">
-                <button data-link="vision" class="text-oaxaca-wood hover:text-oaxaca-clay py-2 font-sans text-xl font-semibold" data-i18n="nav_vision">Visión</button>
-                <button data-link="team" class="text-oaxaca-wood hover:text-oaxaca-clay py-2 font-sans text-xl font-semibold" data-i18n="nav_team">Nosotras</button>
-                <button data-link="schedule" class="text-oaxaca-wood hover:text-oaxaca-clay py-2 font-sans text-xl font-semibold" data-i18n="nav_schedule">Horarios</button>
-                <button data-link="workshops" class="text-oaxaca-wood hover:text-oaxaca-clay py-2 font-sans text-xl font-semibold" data-i18n="nav_workshops">Talleres</button>
-                <button data-link="space" class="text-oaxaca-wood hover:text-oaxaca-clay py-2 font-sans text-xl font-semibold" data-i18n="nav_space">Espacio</button>
-                <button data-link="testimonios" class="text-oaxaca-wood hover:text-oaxaca-clay py-2 font-sans text-xl font-semibold" data-i18n="nav_testimonios">Testimonios</button>
-                <button data-link="contact" class="text-oaxaca-wood hover:text-oaxaca-clay py-2 font-sans text-xl font-semibold" data-i18n="nav_contact">Contacto</button>
-                <button id="lang-toggle-mobile" class="text-oaxaca-wood hover:text-oaxaca-clay py-2 font-sans text-xl font-bold uppercase" onclick="window.languageManager.toggleLanguage()">EN</button>
+
+            <!-- Mobile Menu Dropdown Panel (Right-aligned, auto width only) -->
+            <div id="mobile-menu" class="hidden md:hidden absolute right-4 sm:right-6 lg:right-8 top-[calc(100%-0.5rem)] w-auto min-w-[200px] bg-oaxaca-cream border border-oaxaca-wood/15 shadow-2xl rounded-2xl p-4 py-3 z-50">
+                <div class="space-y-2 text-right flex flex-col items-end">
+                    <button data-link="vision" class="text-oaxaca-wood hover:text-oaxaca-clay py-1.5 font-sans text-lg font-semibold text-right transition" data-i18n="nav_vision">Visión</button>
+                    <button data-link="team" class="text-oaxaca-wood hover:text-oaxaca-clay py-1.5 font-sans text-lg font-semibold text-right transition" data-i18n="nav_team">Nosotras</button>
+                    <button data-link="schedule" class="text-oaxaca-wood hover:text-oaxaca-clay py-1.5 font-sans text-lg font-semibold text-right transition" data-i18n="nav_schedule">Horarios</button>
+                    <button data-link="workshops" class="text-oaxaca-wood hover:text-oaxaca-clay py-1.5 font-sans text-lg font-semibold text-right transition" data-i18n="nav_workshops">Talleres</button>
+                    <button data-link="space" class="text-oaxaca-wood hover:text-oaxaca-clay py-1.5 font-sans text-lg font-semibold text-right transition" data-i18n="nav_space">Espacio</button>
+                    <button data-link="testimonios" class="text-oaxaca-wood hover:text-oaxaca-clay py-1.5 font-sans text-lg font-semibold text-right transition" data-i18n="nav_testimonios">Testimonios</button>
+                    <button data-link="contact" class="text-oaxaca-wood hover:text-oaxaca-clay py-1.5 font-sans text-lg font-semibold text-right transition" data-i18n="nav_contact">Contacto</button>
+                    <div class="pt-2 mt-1 border-t border-oaxaca-wood/15 w-full text-right flex justify-end">
+                        <button id="lang-toggle-mobile" class="text-oaxaca-wood hover:text-oaxaca-clay font-bold border border-oaxaca-wood/30 rounded-full px-3 py-1 text-sm bg-white transition duration-300 uppercase" onclick="window.languageManager.toggleLanguage()">EN</button>
+                    </div>
+                </div>
             </div>
         </div>
     </nav>
