@@ -40,17 +40,17 @@ export const instructorsData = {
         phone: '529513464383'
     },
 
-    'andres': {
-        name: 'Andrés',
-        style: 'Āsana, Prāṇāyāma & Dhāraṇā',
-        style_en: 'Āsana, Prāṇāyāma & Dhāraṇā',
-        image: 'assets/instructoras/Andres.jpeg',
-        bio: 'En medio del ruido constante, la confusión y la distracción del mundo actual, a veces nos movemos sin recordar hacia dónde vamos. Creo firmemente que el silencio y la calma interna son actos de valentía y re-evolución con uno mismo. A través del autoconocimiento y la disciplina constante, acompaño a quienes sienten el llamado a cultivar su gozo interno, buscando que la paz del mundo comience en la quietud de nuestro propio espacio.',
-        bio_en: 'In the midst of the constant noise, confusion, and distraction of today\'s world, we sometimes move without remembering where we are going. I firmly believe that silence and inner calm are acts of bravery and a re-evolution with oneself. Through self-awareness and constant discipline, I accompany those who feel the calling to cultivate their inner joy, seeking to let the peace of the world begin in the stillness of our own space.',
-        quote: 'La incapacidad del ser humano para sentarse tranquilamente en silencio en una habitación es la raíz de todos sus problemas. — Blaise Pascal',
-        quote_en: 'All of humanity\'s problems stem from man\'s inability to sit quietly in a room alone. — Blaise Pascal',
-        classDesc: 'Un espacio íntimo y de atención plena diseñado para crear silencio y unión profunda. A través de la disciplina y la práctica constante, proponemos un viaje hacia la meditación y el gozo interno estructurado bajo una tríada poderosa:<br><br>✨ <strong>Āsana (Conexión Surya):</strong> Movimiento consciente para habitar y preparar el cuerpo.<br>🌬️ <strong>Prāṇāyāma:</strong> El arte de respirar y el control de la energía vital.<br>🧠 <strong>Dhāraṇā:</strong> Concentración profunda para calmar y observar la mente.<br><br>Al finalizar la sesión, compartiremos un momento de unión recibiendo <strong>Prasad</strong> (alimento consagrado y ofrendado) como símbolo de agradecimiento y conexión comunitaria.',
-        classDesc_en: 'An intimate mindfulness space designed to create silence and deep union. Through discipline and constant practice, we propose a journey towards meditation and inner joy, structured under a powerful triad:<br><br>✨ <strong>Āsana (Surya Connection):</strong> Conscious movement to inhabit and prepare the body.<br>🌬️ <strong>Prāṇāyāma:</strong> The art of breathing and the control of vital energy.<br>🧠 <strong>Dhāraṇā:</strong> Deep concentration to calm and observe the mind.<br><br>At the end of the session, we will share a moment of union, receiving <strong>Prasad</strong> (consecrated and offered food) as a symbol of gratitude and community connection.',
+    'sol': {
+        name: 'Sol',
+        style: 'Vinyasa',
+        style_en: 'Vinyasa',
+        image: '',
+        bio: '',
+        bio_en: '',
+        quote: '',
+        quote_en: '',
+        classDesc: '',
+        classDesc_en: '',
         phone: '529513464383'
     }
 };

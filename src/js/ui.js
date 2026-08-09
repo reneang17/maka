@@ -28,7 +28,7 @@ function initRandomInstructors() {
     const container = document.getElementById('instructors-container');
     if (!container) return; // Guard clause if container doesn't exist yet
 
-    const instructorKeys = ['maria', 'alosja', 'phan', 'karina', 'paty', 'andres'];
+    const instructorKeys = ['maria', 'alosja', 'phan', 'karina', 'paty', 'sol'];
     
     // Shuffle
     instructorKeys.sort(() => Math.random() - 0.5);
@@ -244,7 +244,7 @@ function initScrollEffects() {
                     'maria': 'María',
                     'alosja': 'Alosja',
                     'karina': 'Karina',
-                    'andres': 'Andrés'
+                    'sol': 'Sol'
                 };
                 const key = pageId.replace('instructor-', '');
                 if (nameMap[key]) {
@@ -263,7 +263,7 @@ function initScrollEffects() {
 
 function initInstructors() {
     // Temporarily disabled instructor profiles (still being worked on)
-    const disabledProfiles = [];
+    const disabledProfiles = ['sol'];
     
     document.querySelectorAll('[data-instructor]').forEach(item => {
         const key = item.getAttribute('data-instructor');
