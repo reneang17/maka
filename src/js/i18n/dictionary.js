@@ -256,7 +256,7 @@ export const translations = {
         es: "En esta sección encontrarás los talleres regulares que se realizan en el estudio de Maka Yoga. Talleres que buscan ayudarnos a explorar diferentes direcciones de la búsqueda humana y el bienestar.", 
         en: "In this section you will find regular workshops held at the Maka Yoga studio. Workshops aimed at helping us explore different directions of human exploration and well-being." 
     },
-    "ws_agata_tag": { es: "FACILITADORA: AGATA", en: "FACILITATOR: AGATA" },
+    "ws_agata_tag": { es: "Imparte: Agata", en: "Taught by: Agata" },
     "ws_agata_title": { es: "Cartografías de lo Invisible", en: "Cartographies of the Invisible" },
     "ws_agata_subtitle": { es: "Espacios de terapia regresiva, constelaciones familiares, viajes chamánicos y exploración transpersonal con Agata (Psicóloga Transpersonal)", en: "Spaces for regressive therapy, family constellations, shamanic journeys, and transpersonal exploration with Agata (Transpersonal Psychologist)" },
     "ws_agata_about_title": { es: "Sobre mí", en: "About me" },
