@@ -4,6 +4,7 @@ export const translations = {
     "nav_team": { es: "Nosotras", en: "Team" },
     "nav_schedule": { es: "Horarios", en: "Schedule" },
     "nav_space": { es: "Espacio", en: "Space" },
+    "nav_workshops": { es: "Talleres", en: "Workshops" },
     "nav_contact": { es: "Contacto", en: "Contact" },
     "nav_testimonios": { es: "Testimonios", en: "Reviews" },
 
@@ -244,5 +245,55 @@ export const translations = {
     "cont_connect_title": { es: "Conecta", en: "Connect" },
 
     // Global
-    "whatsapp_float": { es: "¡Escríbenos!", en: "Message us!" }
+    "whatsapp_float": { es: "¡Escríbenos!", en: "Message us!" },
+
+    // Workshops Page
+    "ws_nav": { es: "Talleres", en: "Workshops" },
+    "ws_back": { es: "← Volver al inicio", en: "← Back to home" },
+    "ws_tag": { es: "TALLERES EN MAKA YOGA", en: "WORKSHOPS AT MAKA YOGA" },
+    "ws_title": { es: "Exploración & Transformación", en: "Exploration & Transformation" },
+    "ws_intro": { 
+        es: "En esta sección encontrarás los talleres regulares que se realizan en el estudio de Maka Yoga. Talleres que buscan ayudarnos a explorar diferentes direcciones de la búsqueda humana y el bienestar.", 
+        en: "In this section you will find regular workshops held at the Maka Yoga studio. Workshops aimed at helping us explore different directions of human exploration and well-being." 
+    },
+    "ws_agata_tag": { es: "TALLERISTA & FACILITADORA", en: "WORKSHOP FACILITATOR" },
+    "ws_agata_name": { es: "Agata", en: "Agata" },
+    "ws_agata_subtitle": { es: "Psicóloga Transpersonal, Terapia Regresiva, Constelaciones Familiares y Ritual Sistémico", en: "Transpersonal Psychologist, Regressive Therapy, Family Constellations & Systemic Ritual" },
+    "ws_agata_about_title": { es: "Sobre mí", en: "About me" },
+    "ws_agata_about_content": { 
+        es: "Me llamo Agata. Originalmente soy de Rusia, pero casi 4 años vivo en Oaxaca.<br><br>Soy psicóloga transpersonal, especializada en terapia regresiva, constelaciones familiares y ritual sistémico.<br><br>Me formé como hipnoterapeuta en el Instituto de Psicología y Psicoterapia Integrativa de Moscú y posteriormente realicé una formación de dos años en Psicología Transpersonal en el Instituto Macuil (Oaxaca).<br><br>Llevo casi seis años acompañando procesos terapéuticos y facilitando espacios de exploración interior.<br>Guio círculos de sueños y trabajo con el mundo onírico como una vía de autoconocimiento y transformación.<br>Formo parte de un linaje poco común de mujeres dedicadas a la Rosa como planta maestra iniciada con curanderas mexicanas.<br><br>Mi trabajo se desarrolla en torno a la exploración del inconsciente, los estados ampliados de conciencia y el lenguaje simbólico de la psique.",
+        en: "My name is Agata. I am originally from Russia, but I have lived in Oaxaca for almost 4 years.<br><br>I am a transpersonal psychologist, specialized in regressive therapy, family constellations, and systemic ritual.<br><br>I trained as a hypnotherapist at the Institute of Integrative Psychology and Psychotherapy in Moscow and later completed a two-year training in Transpersonal Psychology at the Macuil Institute (Oaxaca).<br><br>I have been accompanying therapeutic processes and facilitating spaces for inner exploration for almost six years.<br>I guide dream circles and work with the dream world as a path to self-knowledge and transformation.<br>I am part of a rare lineage of women dedicated to the Rose as a master plant, initiated with Mexican curanderas.<br><br>My work revolves around the exploration of the unconscious, expanded states of consciousness, and the symbolic language of the psyche."
+    },
+    "ws_agata_workshops_title": { es: "Imparto talleres:", en: "Workshops offered:" },
+    "ws_agata_ws1_title": { es: "Regresiones grupales", en: "Group Regressions" },
+    "ws_agata_ws1_desc": { 
+        es: "Viajes guiados hacia memorias profundas y capas más sutiles de la psique. Este metodo permite acceder al origen de bloqueos emocionales, traumas, y patrones repetitivos que muchas veces escapan a la comprensión racional. La terapia regresiva abre la puerta a una vision más amplia de la historia personal, promoviendo liberación, integración y transformación.",
+        en: "Guided journeys into deep memories and subtle layers of the psyche. This method allows access to the origin of emotional blockages, traumas, and repetitive patterns that often escape rational understanding. Regressive therapy opens the door to a broader view of personal history, promoting liberation, integration, and transformation."
+    },
+    "ws_agata_ws2_title": { es: "Viajes chamánicos", en: "Shamanic Journeys" },
+    "ws_agata_ws2_desc": { 
+        es: "Prácticas de exploración interior acompañadas por el sonido del tambor, orientadas al encuentro con animales de poder, guías, paisajes simbólicos y aspectos profundos de la propia psique. Son experiencias inmersivas que fortalecen la intuición, la conexión con el mundo interior y abren nuevos recursos internos.",
+        en: "Inner exploration practices accompanied by the sound of the drum, oriented toward meeting power animals, guides, symbolic landscapes, and deep aspects of one's psyche. These are immersive experiences that strengthen intuition, connection with the inner world, and open new internal resources."
+    },
+    "ws_agata_ws3_title": { es: "Constelaciones familiares y Ritual Sistémico", en: "Family Constellations & Systemic Ritual" },
+    "ws_agata_ws3_desc": { 
+        es: "El ritual ofrece un espacio para explorar las tensiones presentes en el sistema familiar, reconocer dinámicas que se repiten a través de las generaciones y descubrir los recursos que también forman parte del linaje. Un trabajo terapéutico orientado a explorar y liberar las dinámicas ocultas del sistema familiar: creencias limitantes, patrones, miedos heredados, lealtades invisibles en vínculos transgeneracionales. Este metodo permite reconocer lo que necesita ser visto, honrar el linaje y liberar el peso del pasado, dando paso a nuevas posibilidades de ser y estar en el mundo.",
+        en: "The ritual offers a space to explore tensions present in the family system, recognize dynamics repeated across generations, and discover resources that are also part of the lineage. A therapeutic work oriented toward exploring and releasing hidden family dynamics: limiting beliefs, patterns, inherited fears, and invisible loyalties in transgenerational bonds. This method allows recognizing what needs to be seen, honoring lineage, and releasing past burdens, opening space for new ways of being."
+    },
+    "ws_agata_ws4_title": { es: "Rituales con la Rueda Chamánica", en: "Shamanic Wheel Rituals" },
+    "ws_agata_ws4_desc": { 
+        es: "Ceremonias y experiencias grupales basadas en la Rueda Medicinal como mapa simbólico de los ciclos de la vida, los elementos, las direcciones y las fuerzas de la naturaleza. Estos rituales invitan a restaurar el equilibrio, fortalecer la relación con uno mismo y con el entorno, y abrir espacios de transición e integración.",
+        en: "Group ceremonies and experiences based on the Medicine Wheel as a symbolic map of life's cycles, elements, directions, and forces of nature. These rituals invite restoring balance, strengthening relationship with oneself and environment, and opening spaces for transition and integration."
+    },
+    "ws_agata_ws5_title": { es: "Círculos de sueños", en: "Dream Circles" },
+    "ws_agata_ws5_desc": { 
+        es: "Espacios dedicados a explorar el lenguaje simbólico de los sueños desde una perspectiva transpersonal y vivencial. A través del diálogo, la imaginación activa, el psicodrama y otras herramientas creativas, los sueños dejan de ser interpretaciones para convertirse en experiencias que revelan recursos, conflictos y posibilidades de transformación.",
+        en: "Spaces dedicated to exploring the symbolic language of dreams from a transpersonal and experiential perspective. Through dialogue, active imagination, psychodrama, and other creative tools, dreams transform from interpretations into experiences revealing resources, conflicts, and possibilities for transformation."
+    },
+    "ws_agata_ws6_title": { es: "Viajes de inmersión con el Oráculo de las Tejedoras", en: "Immersion Journeys with the Weavers' Oracle" },
+    "ws_agata_ws6_desc": { 
+        es: "Inspirado en la memoria de los antiguos círculos de mujeres, el Oráculo de las Tejedoras abre un espacio para encontrarse con arquetipos femeninos, ancestras y espíritus guardianes. Es una invitación a escuchar la intuición, reconocer la fuerza que habita en nosotras y encontrar la guia, el sosten y el apoyo en momentos de cambio y incertidumbre.",
+        en: "Inspired by the memory of ancient women's circles, the Weavers' Oracle opens a space to meet female archetypes, ancestors, and guardian spirits. It is an invitation to listen to intuition, recognize the strength within us, and find guidance, support, and sustenance in times of change and uncertainty."
+    },
+    "ws_agata_whatsapp": { es: "Pedir información sobre los talleres de Agata por WhatsApp", en: "Inquire about Agata's workshops on WhatsApp" }
 };

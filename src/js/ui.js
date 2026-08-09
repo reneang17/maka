@@ -244,6 +244,8 @@ function initScrollEffects() {
                 } else {
                     whatsappBtn.href = `https://wa.me/529513464383?text=${defaultMsg}`;
                 }
+            } else if (pageId === 'workshops') {
+                whatsappBtn.href = `https://wa.me/529513464383?text=${encodeURIComponent('Hola, me interesa pedir información sobre los talleres de Agata en Maka Yoga')}`;
             } else {
                 whatsappBtn.href = `https://wa.me/529513464383?text=${defaultMsg}`;
             }
