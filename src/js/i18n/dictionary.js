@@ -256,9 +256,9 @@ export const translations = {
         es: "En esta sección encontrarás los talleres regulares que se realizan en el estudio de Maka Yoga. Talleres que buscan ayudarnos a explorar diferentes direcciones de la búsqueda humana y el bienestar.", 
         en: "In this section you will find regular workshops held at the Maka Yoga studio. Workshops aimed at helping us explore different directions of human exploration and well-being." 
     },
-    "ws_agata_tag": { es: "TALLERISTA & FACILITADORA", en: "WORKSHOP FACILITATOR" },
-    "ws_agata_name": { es: "Agata", en: "Agata" },
-    "ws_agata_subtitle": { es: "Psicóloga Transpersonal, Terapia Regresiva, Constelaciones Familiares y Ritual Sistémico", en: "Transpersonal Psychologist, Regressive Therapy, Family Constellations & Systemic Ritual" },
+    "ws_agata_tag": { es: "FACILITADORA: AGATA", en: "FACILITATOR: AGATA" },
+    "ws_agata_title": { es: "Cartografías de lo Invisible", en: "Cartographies of the Invisible" },
+    "ws_agata_subtitle": { es: "Espacios de terapia regresiva, constelaciones familiares, viajes chamánicos y exploración transpersonal con Agata (Psicóloga Transpersonal)", en: "Spaces for regressive therapy, family constellations, shamanic journeys, and transpersonal exploration with Agata (Transpersonal Psychologist)" },
     "ws_agata_about_title": { es: "Sobre mí", en: "About me" },
     "ws_agata_about_content": { 
         es: "Me llamo Agata. Originalmente soy de Rusia, pero casi 4 años vivo en Oaxaca.<br><br>Soy psicóloga transpersonal, especializada en terapia regresiva, constelaciones familiares y ritual sistémico.<br><br>Me formé como hipnoterapeuta en el Instituto de Psicología y Psicoterapia Integrativa de Moscú y posteriormente realicé una formación de dos años en Psicología Transpersonal en el Instituto Macuil (Oaxaca).<br><br>Llevo casi seis años acompañando procesos terapéuticos y facilitando espacios de exploración interior.<br>Guio círculos de sueños y trabajo con el mundo onírico como una vía de autoconocimiento y transformación.<br>Formo parte de un linaje poco común de mujeres dedicadas a la Rosa como planta maestra iniciada con curanderas mexicanas.<br><br>Mi trabajo se desarrolla en torno a la exploración del inconsciente, los estados ampliados de conciencia y el lenguaje simbólico de la psique.",
