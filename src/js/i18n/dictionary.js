@@ -263,7 +263,7 @@ export const translations = {
     // Event: Karina - Cerrando el Año
     "ws_karina_badge": { es: "Clase Especial · 19 de diciembre", en: "Special Class · December 19" },
     "ws_karina_tag": { es: "Imparte: Karina Portillo", en: "Taught by: Karina Portillo" },
-    "ws_karina_detail_tag": { es: "Clase Especial de Fin de Año · Imparte: Karina Portillo", en: "Year-End Special Class · Taught by: Karina Portillo" },
+    "ws_karina_detail_prefix": { es: "Clase Especial de Fin de Año · Imparte:", en: "Year-End Special Class · Taught by:" },
     "ws_karina_title": { es: "Agradeciendo Nuestra Práctica y Cerrando el Año", en: "Honoring Our Practice & Closing the Year" },
     "ws_karina_subtitle": {
         es: "Una invitación a mover el cuerpo, respirar con calma y despedir el año desde la presencia y la ligereza.",

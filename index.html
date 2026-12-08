@@ -1505,9 +1505,10 @@
                 <div class="bg-white/85 backdrop-blur-sm rounded-[2.5rem] p-6 sm:p-10 md:p-14 shadow-xl border border-oaxaca-wood/10 mb-12">
                     <!-- Header -->
                     <div class="text-center md:text-left mb-10 border-b border-oaxaca-wood/10 pb-8">
-                        <span class="font-sans uppercase tracking-widest text-oaxaca-clay font-bold text-sm mb-2 block" data-i18n="ws_karina_detail_tag">
-                            Clase Especial de Fin de Año · Imparte: Karina Portillo
-                        </span>
+                        <div class="font-sans uppercase tracking-widest text-oaxaca-clay font-bold text-sm mb-2 flex flex-wrap items-center justify-center md:justify-start gap-1.5">
+                            <span data-i18n="ws_karina_detail_prefix">Clase Especial de Fin de Año · Imparte:</span>
+                            <button data-link="instructor-karina" class="underline decoration-dotted underline-offset-4 hover:text-oaxaca-wood transition font-bold uppercase">Karina Portillo</button>
+                        </div>
                         <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl text-oaxaca-wood mb-3 leading-tight" data-i18n="ws_karina_title">
                             Agradeciendo Nuestra Práctica y Cerrando el Año
                         </h2>
@@ -1616,7 +1617,10 @@
                                 <p class="font-serif text-3xl md:text-4xl text-oaxaca-wood italic leading-snug mb-4" data-i18n="ws_karina_quote">
                                     "Cualquier día, mes o año es una oportunidad para regalarnos un ritmo más consciente, recordarnos lo que importa y volver a lo esencial: respirar, sentir, y permitirnos renacer con ligereza."
                                 </p>
-                                <p class="text-oaxaca-clay font-bold uppercase tracking-widest text-sm">— Karina Portillo</p>
+                                <button data-link="instructor-karina" class="text-oaxaca-clay hover:text-oaxaca-wood font-bold uppercase tracking-widest text-sm underline decoration-dotted underline-offset-4 transition inline-flex items-center gap-1.5">
+                                    <span>— Karina Portillo</span>
+                                    <i class="fas fa-arrow-right text-xs"></i>
+                                </button>
                             </div>
                         </div>
                         <div class="lg:col-span-5">

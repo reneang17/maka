@@ -19,6 +19,7 @@ export function initRouter() {
     document.querySelectorAll('[data-link]').forEach(link => {
         link.addEventListener('click', (e) => {
             e.preventDefault();
+            e.stopPropagation();
             const page = link.getAttribute('data-link');
             const section = link.getAttribute('data-section');
             navigateTo(page, section);
