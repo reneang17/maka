@@ -253,7 +253,11 @@ function initScrollEffects() {
                     whatsappBtn.href = `https://wa.me/529513464383?text=${defaultMsg}`;
                 }
             } else if (pageId === 'workshops') {
+                whatsappBtn.href = `https://wa.me/529513464383?text=${encodeURIComponent('Hola, me interesa pedir información sobre los talleres y eventos en Maka Yoga')}`;
+            } else if (pageId === 'workshop-agata') {
                 whatsappBtn.href = `https://wa.me/529513464383?text=${encodeURIComponent('Hola, me interesa pedir información sobre los talleres de Agata en Maka Yoga')}`;
+            } else if (pageId === 'workshop-cierre-ano') {
+                whatsappBtn.href = `https://wa.me/529513464383?text=${encodeURIComponent('Hola, me interesa reservar mi lugar para la clase especial "Agradeciendo Nuestra Práctica y Cerrando el Año" con Karina')}`;
             } else {
                 whatsappBtn.href = `https://wa.me/529513464383?text=${defaultMsg}`;
             }

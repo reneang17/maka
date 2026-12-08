@@ -1,3 +1,20 @@
+const VALID_PAGES = [
+    'home',
+    'workshops',
+    'workshop-cierre-ano',
+    'workshop-agata',
+    'space',
+    'vision',
+    'schedule',
+    'team',
+    'contact',
+    'testimonios',
+    'instructor-alosja',
+    'instructor-maria',
+    'instructor-karina',
+    'instructor-phan'
+];
+
 export function initRouter() {
     document.querySelectorAll('[data-link]').forEach(link => {
         link.addEventListener('click', (e) => {
@@ -16,27 +33,25 @@ export function initRouter() {
 
     // Check for hash on load
     const hash = window.location.hash.substring(1);
-    const validPages = ['home', 'workshops', 'space', 'vision', 'schedule', 'team', 'contact', 'testimonios', 'instructor-alosja', 'instructor-maria', 'instructor-karina', 'instructor-phan'];
     
-    if (hash && validPages.includes(hash)) {
+    if (hash && VALID_PAGES.includes(hash)) {
         navigateTo(hash, null, false);
     } else {
         navigateTo('home', null, false);
     }
     
-    // Handle browser back button (simple version)
+    // Handle browser back/forward button and direct hash changes
     window.addEventListener('popstate', (e) => {
-        if (e.state && e.state.page) {
-            navigateTo(e.state.page, null, false);
+        const targetPage = (e.state && e.state.page) ? e.state.page : (window.location.hash.substring(1) || 'home');
+        if (VALID_PAGES.includes(targetPage)) {
+            navigateTo(targetPage, null, false);
         }
     });
 }
 
 export function navigateTo(pageId, sectionId = null, pushState = true) {
-    const pages = ['home', 'workshops', 'space', 'vision', 'schedule', 'team', 'contact', 'testimonios', 'instructor-alosja', 'instructor-maria', 'instructor-karina', 'instructor-phan'];
-    
     // Hide all
-    pages.forEach(p => {
+    VALID_PAGES.forEach(p => {
         const el = document.getElementById('page-' + p);
         if (el) el.classList.add('hidden');
     });

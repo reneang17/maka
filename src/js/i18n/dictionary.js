@@ -250,12 +250,64 @@ export const translations = {
     // Workshops Page
     "ws_nav": { es: "Talleres", en: "Workshops" },
     "ws_back": { es: "← Volver al inicio", en: "← Back to home" },
-    "ws_tag": { es: "TALLERES EN MAKA YOGA", en: "WORKSHOPS AT MAKA YOGA" },
+    "ws_back_to_list": { es: "← Volver a Talleres y Eventos", en: "← Back to Workshops & Events" },
+    "ws_tag": { es: "TALLERES Y EVENTOS EN MAKA YOGA", en: "WORKSHOPS & EVENTS AT MAKA YOGA" },
     "ws_title": { es: "Exploración & Transformación", en: "Exploration & Transformation" },
     "ws_intro": { 
-        es: "En esta sección encontrarás los talleres regulares que se realizan en el estudio de Maka Yoga. Talleres que buscan ayudarnos a explorar diferentes direcciones de la búsqueda humana y el bienestar.", 
-        en: "In this section you will find regular workshops held at the Maka Yoga studio. Workshops aimed at helping us explore different directions of human exploration and well-being." 
+        es: "En esta sección encontrarás los talleres y eventos especiales que se realizan en Maka Yoga. Espacios creados para mover el cuerpo, respirar profundo y explorar el bienestar en comunidad.", 
+        en: "In this section you will find the workshops and special events held at Maka Yoga. Spaces created to move your body, breathe deeply, and explore well-being in community." 
     },
+    "ws_view_event": { es: "Ver detalles del evento", en: "View event details" },
+    "ws_view_workshops": { es: "Explorar talleres", en: "Explore workshops" },
+
+    // Event: Karina - Cerrando el Año
+    "ws_karina_badge": { es: "Clase Especial · 19 de diciembre", en: "Special Class · December 19" },
+    "ws_karina_tag": { es: "Imparte: Karina Portillo", en: "Taught by: Karina Portillo" },
+    "ws_karina_detail_tag": { es: "Clase Especial de Fin de Año · Imparte: Karina Portillo", en: "Year-End Special Class · Taught by: Karina Portillo" },
+    "ws_karina_title": { es: "Agradeciendo Nuestra Práctica y Cerrando el Año", en: "Honoring Our Practice & Closing the Year" },
+    "ws_karina_subtitle": {
+        es: "Una invitación a mover el cuerpo, respirar con calma y despedir el año desde la presencia y la ligereza.",
+        en: "An invitation to move your body, breathe calmly, and close the year with presence and lightness."
+    },
+    "ws_karina_card_desc": {
+        es: "Una sesión moderada de asanas abierta a todo público para agradecer este año de práctica, soltar sin exigencias y cerrar ciclos respirando con ligereza.",
+        en: "A moderate asana session open to everyone to give thanks for this year of practice, let go without rigid expectations, and close cycles breathing with lightness."
+    },
+    "ws_karina_date_short": { es: "Sábado 19 de dic · 17:00 hrs", en: "Saturday, Dec 19 · 5:00 PM" },
+    "ws_karina_fee_short": { es: "Costo de recuperación $200", en: "Recovery fee $200 MXN" },
+    "ws_karina_expect_title": { es: "¿Qué esperar de este encuentro?", en: "What to expect from this gathering?" },
+    "ws_karina_expect_p1": {
+        es: "En esta clase especial queremos agradecer este año de práctica buscando una mayor integración a través de una sesión moderada de asanas.",
+        en: "In this special class, we want to give thanks for this year of practice, seeking greater integration through a moderate asana session."
+    },
+    "ws_karina_expect_p2": {
+        es: "Para Karina, el yoga no es una religión ni un examen de pureza ni de posturas perfectas. Es una práctica para cuerpos reales y vidas reales: mover la espalda, calmar la mente, respirar mejor y soltar el cansancio acumulado sin juicios.",
+        en: "For Karina, yoga is neither a religion nor a purity test of perfect postures. It is a practice for real bodies and real lives: moving the spine, calming the mind, breathing better, and releasing accumulated fatigue without judgment."
+    },
+    "ws_karina_expect_p3": {
+        es: "Nos regalamos una pausa consciente antes de cerrar el año para recordar lo que importa y volver a lo esencial: respirar, sentir y darnos permiso de comenzar lo que viene con más ligereza.",
+        en: "We gift ourselves a conscious pause before closing the year to remember what matters and return to the essential: breathing, feeling, and allowing ourselves to step into what comes next with lightness."
+    },
+    "ws_label_date": { es: "Fecha", en: "Date" },
+    "ws_label_time": { es: "Hora", en: "Time" },
+    "ws_label_audience": { es: "Público", en: "Audience" },
+    "ws_label_fee": { es: "Costo de recuperación", en: "Recovery fee" },
+    "ws_label_spot": { es: "Reservación", en: "Reservation" },
+    "ws_label_location": { es: "Lugar", en: "Location" },
+    "ws_karina_date": { es: "Sábado 19 de diciembre", en: "Saturday, December 19" },
+    "ws_karina_time": { es: "17:00 hrs", en: "5:00 PM" },
+    "ws_karina_audience": { es: "Abierto a todo público 💚", en: "Open to everyone 💚" },
+    "ws_karina_fee": { es: "$200 MXN", en: "$200 MXN" },
+    "ws_karina_spot": { es: "Cupo limitado · Se recomienda inscripción previa para reservar tu lugar", en: "Limited capacity · Advance registration recommended to reserve your spot" },
+    "ws_karina_whatsapp": { es: "Reservar lugar por WhatsApp · 951 346 4383", en: "Reserve your spot via WhatsApp · 951 346 4383" },
+    "ws_karina_profile_btn": { es: "Conoce más a Karina", en: "Meet Karina" },
+    "ws_karina_quote": {
+        es: "\"Cualquier día, mes o año es una oportunidad para regalarnos un ritmo más consciente, recordarnos lo que importa y volver a lo esencial: respirar, sentir, y permitirnos renacer con ligereza.\"",
+        en: "\"Any day, month, or year is an opportunity to gift ourselves a more conscious pace, remember what matters, and return to the essential: breathing, feeling, and allowing ourselves to be reborn with lightness.\""
+    },
+
+    // Workshops: Agata
+    "ws_agata_badge": { es: "Talleres Regulares", en: "Regular Workshops" },
     "ws_agata_tag": { es: "Imparte: Agata", en: "Taught by: Agata" },
     "ws_agata_title": { es: "Cartografías de lo Invisible", en: "Cartographies of the Invisible" },
     "ws_agata_subtitle": { es: "Espacios de terapia regresiva, constelaciones familiares, viajes chamánicos y exploración transpersonal con Agata (Psicóloga Transpersonal)", en: "Spaces for regressive therapy, family constellations, shamanic journeys, and transpersonal exploration with Agata (Transpersonal Psychologist)" },

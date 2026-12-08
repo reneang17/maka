@@ -1389,13 +1389,13 @@
         </section>
     </div>
 
-    <!-- ================= VISTA: TALLERES / WORKSHOPS ================= -->
+    <!-- ================= VISTA: TALLERES / EVENTOS (LISTA) ================= -->
     <div id="page-workshops" class="hidden pt-24 min-h-screen bg-oaxaca-cream/30">
         <section class="py-12 px-4 sm:px-6 lg:px-8">
             <div class="max-w-7xl mx-auto">
                 <!-- Top Navigation & Intro Header -->
                 <div class="text-center mb-10">
-                    <span class="font-sans uppercase tracking-widest text-oaxaca-clay font-bold text-sm md:text-base mb-2 block" data-i18n="ws_tag">TALLERES EN MAKA YOGA</span>
+                    <span class="font-sans uppercase tracking-widest text-oaxaca-clay font-bold text-sm md:text-base mb-2 block" data-i18n="ws_tag">TALLERES Y EVENTOS EN MAKA YOGA</span>
                     <h2 class="font-serif text-5xl md:text-7xl text-oaxaca-wood mb-4" data-i18n="ws_title">Exploración & Transformación</h2>
                     <button data-link="home" class="text-oaxaca-clay hover:text-oaxaca-wood underline decoration-wavy underline-offset-4 font-medium text-lg" data-i18n="ws_back">
                         &larr; Volver al inicio
@@ -1403,10 +1403,258 @@
                 </div>
 
                 <!-- Studio Workshop Description -->
-                <div class="max-w-4xl mx-auto mb-12 text-center">
+                <div class="max-w-4xl mx-auto mb-14 text-center">
                     <p class="text-xl md:text-2xl text-oaxaca-text/80 font-light leading-relaxed px-4" data-i18n="ws_intro">
-                        En esta sección encontrarás los talleres regulares que se realizan en el estudio de Maka Yoga. Talleres que buscan ayudarnos a explorar diferentes direcciones de la búsqueda humana y el bienestar.
+                        En esta sección encontrarás los talleres y eventos especiales que se realizan en Maka Yoga. Espacios creados para mover el cuerpo, respirar profundo y explorar el bienestar en comunidad.
                     </p>
+                </div>
+
+                <!-- Events & Workshops List -->
+                <div class="max-w-5xl mx-auto space-y-10 mb-14">
+                    <!-- Event Card 1: Karina - Cerrando el Año -->
+                    <article data-link="workshop-cierre-ano" class="cursor-pointer group bg-white/85 backdrop-blur-sm rounded-[2.5rem] overflow-hidden shadow-xl border border-oaxaca-wood/10 hover:shadow-2xl hover:-translate-y-1 transition duration-300 flex flex-col md:flex-row">
+                        <div class="md:w-[320px] lg:w-[360px] flex-shrink-0 bg-oaxaca-cream/50 p-4 flex items-center justify-center">
+                            <div class="w-full aspect-[4/5] rounded-2xl overflow-hidden shadow-md">
+                                <img src="assets/workshop/karina-cierre-flyer.jpg" alt="Agradeciendo Nuestra Práctica y Cerrando el Año - Karina Portillo" class="w-full h-full object-cover group-hover:scale-[1.02] transition duration-500">
+                            </div>
+                        </div>
+                        <div class="p-8 md:p-10 flex flex-col justify-between flex-1">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2 mb-3">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-oaxaca-clay/15 text-oaxaca-clay font-bold text-xs uppercase tracking-wider" data-i18n="ws_karina_badge">
+                                        Clase Especial · 19 de diciembre
+                                    </span>
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-oaxaca-wood/10 text-oaxaca-wood font-semibold text-xs uppercase tracking-wider" data-i18n="ws_karina_tag">
+                                        Imparte: Karina Portillo
+                                    </span>
+                                </div>
+                                <h3 class="font-serif text-4xl md:text-5xl text-oaxaca-wood mb-4 leading-tight group-hover:text-oaxaca-clay transition duration-300" data-i18n="ws_karina_title">
+                                    Agradeciendo Nuestra Práctica y Cerrando el Año
+                                </h3>
+                                <p class="text-oaxaca-text/80 text-lg font-light leading-relaxed mb-6" data-i18n="ws_karina_card_desc">
+                                    Una sesión moderada de asanas abierta a todo público para agradecer este año de práctica, soltar sin exigencias y cerrar ciclos respirando con ligereza.
+                                </p>
+                                <div class="flex flex-wrap gap-x-6 gap-y-2 text-sm md:text-base text-oaxaca-wood/80 font-medium mb-6">
+                                    <span><i class="far fa-calendar-alt text-oaxaca-clay mr-2"></i><span data-i18n="ws_karina_date_short">Sábado 19 de dic · 17:00 hrs</span></span>
+                                    <span><i class="fas fa-tag text-oaxaca-clay mr-2"></i><span data-i18n="ws_karina_fee_short">Costo de recuperación $200</span></span>
+                                </div>
+                            </div>
+                            <div class="pt-4 border-t border-oaxaca-wood/10 flex items-center justify-between">
+                                <span class="inline-flex items-center px-6 py-3 rounded-full bg-oaxaca-wood text-white font-bold text-base group-hover:bg-oaxaca-clay transition duration-300 shadow-md">
+                                    <span data-i18n="ws_view_event">Ver detalles del evento</span>
+                                    <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Event Card 2: Agata - Cartografías de lo Invisible -->
+                    <article data-link="workshop-agata" class="cursor-pointer group bg-white/85 backdrop-blur-sm rounded-[2.5rem] overflow-hidden shadow-xl border border-oaxaca-wood/10 hover:shadow-2xl hover:-translate-y-1 transition duration-300 flex flex-col md:flex-row">
+                        <div class="md:w-[320px] lg:w-[360px] flex-shrink-0 bg-oaxaca-cream/50 p-4 flex items-center justify-center">
+                            <div class="w-full rounded-2xl overflow-hidden shadow-md bg-white">
+                                <img src="assets/workshop/agata-workshop.png" alt="Cartografías de lo Invisible - Talleres de Agata en Maka Yoga" class="w-full h-auto object-cover group-hover:scale-[1.02] transition duration-500">
+                            </div>
+                        </div>
+                        <div class="p-8 md:p-10 flex flex-col justify-between flex-1">
+                            <div>
+                                <div class="flex flex-wrap items-center gap-2 mb-3">
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-oaxaca-clay/15 text-oaxaca-clay font-bold text-xs uppercase tracking-wider" data-i18n="ws_agata_badge">
+                                        Talleres Regulares
+                                    </span>
+                                    <span class="inline-flex items-center px-3 py-1 rounded-full bg-oaxaca-wood/10 text-oaxaca-wood font-semibold text-xs uppercase tracking-wider" data-i18n="ws_agata_tag">
+                                        Imparte: Agata
+                                    </span>
+                                </div>
+                                <h3 class="font-serif text-4xl md:text-5xl text-oaxaca-wood mb-4 leading-tight group-hover:text-oaxaca-clay transition duration-300" data-i18n="ws_agata_title">
+                                    Cartografías de lo Invisible
+                                </h3>
+                                <p class="text-oaxaca-text/80 text-lg font-light leading-relaxed mb-6" data-i18n="ws_agata_subtitle">
+                                    Espacios de terapia regresiva, constelaciones familiares, viajes chamánicos y exploración transpersonal con Agata (Psicóloga Transpersonal)
+                                </p>
+                            </div>
+                            <div class="pt-4 border-t border-oaxaca-wood/10 flex items-center justify-between">
+                                <span class="inline-flex items-center px-6 py-3 rounded-full bg-oaxaca-wood text-white font-bold text-base group-hover:bg-oaxaca-clay transition duration-300 shadow-md">
+                                    <span data-i18n="ws_view_workshops">Explorar talleres</span>
+                                    <i class="fas fa-arrow-right ml-2 transform group-hover:translate-x-1 transition"></i>
+                                </span>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Back to top / home button at bottom -->
+                <div class="text-center mt-10">
+                    <button data-link="home" class="text-oaxaca-clay hover:text-oaxaca-wood underline decoration-wavy underline-offset-4 font-medium text-lg" data-i18n="ws_back">
+                        &larr; Volver al inicio
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ================= VISTA: EVENTO - KARINA (CERRANDO EL AÑO) ================= -->
+    <div id="page-workshop-cierre-ano" class="hidden pt-24 min-h-screen bg-oaxaca-cream/30">
+        <section class="py-12 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-6xl mx-auto">
+                <div class="mb-8">
+                    <button data-link="workshops" class="text-oaxaca-clay hover:text-oaxaca-wood underline decoration-wavy underline-offset-4 font-medium text-lg" data-i18n="ws_back_to_list">
+                        &larr; Volver a Talleres y Eventos
+                    </button>
+                </div>
+
+                <div class="bg-white/85 backdrop-blur-sm rounded-[2.5rem] p-6 sm:p-10 md:p-14 shadow-xl border border-oaxaca-wood/10 mb-12">
+                    <!-- Header -->
+                    <div class="text-center md:text-left mb-10 border-b border-oaxaca-wood/10 pb-8">
+                        <span class="font-sans uppercase tracking-widest text-oaxaca-clay font-bold text-sm mb-2 block" data-i18n="ws_karina_detail_tag">
+                            Clase Especial de Fin de Año · Imparte: Karina Portillo
+                        </span>
+                        <h2 class="font-serif text-4xl sm:text-5xl md:text-6xl text-oaxaca-wood mb-3 leading-tight" data-i18n="ws_karina_title">
+                            Agradeciendo Nuestra Práctica y Cerrando el Año
+                        </h2>
+                        <p class="text-oaxaca-text/75 text-lg md:text-xl font-light" data-i18n="ws_karina_subtitle">
+                            Una invitación a mover el cuerpo, respirar con calma y despedir el año desde la presencia y la ligereza.
+                        </p>
+                    </div>
+
+                    <!-- Flyer + Event Details Grid -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 lg:gap-12 items-start mb-12">
+                        <!-- Flyer -->
+                        <div class="lg:col-span-5 flex justify-center">
+                            <div class="w-full max-w-md rounded-3xl overflow-hidden shadow-2xl border-4 border-white bg-oaxaca-cream/30">
+                                <img src="assets/workshop/karina-cierre-flyer.jpg" alt="Flyer Agradeciendo Nuestra Práctica y Cerrando el Año" class="w-full h-auto object-cover">
+                            </div>
+                        </div>
+
+                        <!-- Description + Practical Info -->
+                        <div class="lg:col-span-7 flex flex-col justify-between">
+                            <div class="mb-8">
+                                <h3 class="font-serif text-3xl md:text-4xl text-oaxaca-wood mb-5 border-l-4 border-oaxaca-clay pl-4" data-i18n="ws_karina_expect_title">
+                                    ¿Qué esperar de este encuentro?
+                                </h3>
+                                <div class="text-oaxaca-text/90 text-lg font-light leading-relaxed space-y-4">
+                                    <p data-i18n="ws_karina_expect_p1">
+                                        En esta clase especial queremos agradecer este año de práctica buscando una mayor integración a través de una sesión moderada de asanas.
+                                    </p>
+                                    <p data-i18n="ws_karina_expect_p2">
+                                        Para Karina, el yoga no es una religión ni un examen de pureza ni de posturas perfectas. Es una práctica para cuerpos reales y vidas reales: mover la espalda, calmar la mente, respirar mejor y soltar el cansancio acumulado sin juicios.
+                                    </p>
+                                    <p data-i18n="ws_karina_expect_p3">
+                                        Nos regalamos una pausa consciente antes de cerrar el año para recordar lo que importa y volver a lo esencial: respirar, sentir y darnos permiso de comenzar lo que viene con más ligereza.
+                                    </p>
+                                </div>
+                            </div>
+
+                            <!-- Practical Info Box -->
+                            <div class="bg-oaxaca-cream/60 rounded-2xl p-6 md:p-7 border border-oaxaca-wood/10 mb-8">
+                                <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 text-oaxaca-text/90">
+                                    <div class="flex items-start gap-3">
+                                        <span class="w-9 h-9 rounded-full bg-oaxaca-clay/15 text-oaxaca-clay flex items-center justify-center flex-shrink-0 mt-0.5"><i class="far fa-calendar-alt"></i></span>
+                                        <div>
+                                            <div class="text-xs uppercase tracking-wider font-bold text-oaxaca-wood/60" data-i18n="ws_label_date">Fecha</div>
+                                            <div class="font-semibold text-base" data-i18n="ws_karina_date">Sábado 19 de diciembre</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span class="w-9 h-9 rounded-full bg-oaxaca-clay/15 text-oaxaca-clay flex items-center justify-center flex-shrink-0 mt-0.5"><i class="far fa-clock"></i></span>
+                                        <div>
+                                            <div class="text-xs uppercase tracking-wider font-bold text-oaxaca-wood/60" data-i18n="ws_label_time">Hora</div>
+                                            <div class="font-semibold text-base" data-i18n="ws_karina_time">17:00 hrs</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span class="w-9 h-9 rounded-full bg-oaxaca-clay/15 text-oaxaca-clay flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fas fa-users"></i></span>
+                                        <div>
+                                            <div class="text-xs uppercase tracking-wider font-bold text-oaxaca-wood/60" data-i18n="ws_label_audience">Público</div>
+                                            <div class="font-semibold text-base" data-i18n="ws_karina_audience">Abierto a todo público 💚</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3">
+                                        <span class="w-9 h-9 rounded-full bg-oaxaca-clay/15 text-oaxaca-clay flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fas fa-hand-holding-heart"></i></span>
+                                        <div>
+                                            <div class="text-xs uppercase tracking-wider font-bold text-oaxaca-wood/60" data-i18n="ws_label_fee">Costo de recuperación</div>
+                                            <div class="font-semibold text-base" data-i18n="ws_karina_fee">$200 MXN</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3 sm:col-span-2">
+                                        <span class="w-9 h-9 rounded-full bg-oaxaca-clay/15 text-oaxaca-clay flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fas fa-user-check"></i></span>
+                                        <div>
+                                            <div class="text-xs uppercase tracking-wider font-bold text-oaxaca-wood/60" data-i18n="ws_label_spot">Reservación</div>
+                                            <div class="font-semibold text-base" data-i18n="ws_karina_spot">Cupo limitado · Se recomienda inscripción previa para reservar tu lugar</div>
+                                        </div>
+                                    </div>
+                                    <div class="flex items-start gap-3 sm:col-span-2">
+                                        <span class="w-9 h-9 rounded-full bg-oaxaca-clay/15 text-oaxaca-clay flex items-center justify-center flex-shrink-0 mt-0.5"><i class="fas fa-map-marker-alt"></i></span>
+                                        <div>
+                                            <div class="text-xs uppercase tracking-wider font-bold text-oaxaca-wood/60" data-i18n="ws_label_location">Lugar</div>
+                                            <div class="font-semibold text-base">Maka Yoga · Rufino Tamayo 917, Barrio de Xochimilco, Oaxaca</div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+
+                            <!-- CTAs -->
+                            <div class="flex flex-wrap items-center gap-4">
+                                <a href="https://wa.me/529513464383?text=Hola%2C%20me%20interesa%20reservar%20mi%20lugar%20para%20la%20clase%20especial%20%22Agradeciendo%20Nuestra%20Pr%C3%A1ctica%20y%20Cerrando%20el%20A%C3%B1o%22%20con%20Karina"
+                                   target="_blank"
+                                   class="inline-flex items-center px-7 py-4 bg-[#25D366] text-white hover:bg-emerald-600 transition duration-300 rounded-full font-bold text-lg shadow-xl hover:scale-105 transform">
+                                    <i class="fab fa-whatsapp mr-3 text-2xl"></i>
+                                    <span data-i18n="ws_karina_whatsapp">Reservar lugar por WhatsApp · 951 346 4383</span>
+                                </a>
+                                <button data-link="instructor-karina" class="inline-flex items-center px-6 py-4 border border-oaxaca-wood/40 text-oaxaca-wood hover:bg-oaxaca-wood hover:text-white transition duration-300 rounded-full font-semibold text-base">
+                                    <span data-i18n="ws_karina_profile_btn">Conoce más a Karina</span>
+                                    <i class="fas fa-arrow-right ml-2"></i>
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Karina Reflection + Practice Photo -->
+                    <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center pt-10 border-t border-oaxaca-wood/10 mb-10">
+                        <div class="lg:col-span-7">
+                            <div class="bg-oaxaca-cream/50 p-8 rounded-2xl border-l-4 border-oaxaca-clay">
+                                <i class="fas fa-quote-left text-oaxaca-clay/30 text-3xl mb-3 block"></i>
+                                <p class="font-serif text-3xl md:text-4xl text-oaxaca-wood italic leading-snug mb-4" data-i18n="ws_karina_quote">
+                                    "Cualquier día, mes o año es una oportunidad para regalarnos un ritmo más consciente, recordarnos lo que importa y volver a lo esencial: respirar, sentir, y permitirnos renacer con ligereza."
+                                </p>
+                                <p class="text-oaxaca-clay font-bold uppercase tracking-widest text-sm">— Karina Portillo</p>
+                            </div>
+                        </div>
+                        <div class="lg:col-span-5">
+                            <div class="rounded-2xl overflow-hidden shadow-lg border border-oaxaca-wood/10 bg-white">
+                                <img src="assets/workshop/karina-cierre-asana.jpg" alt="Karina Portillo practicando yoga" class="w-full h-auto object-cover">
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Studio & Community Photos -->
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+                        <div class="aspect-[3/4] rounded-2xl overflow-hidden shadow-lg border border-oaxaca-wood/10">
+                            <img src="assets/workshop/karina-cierre-loto.jpg" alt="Karina Portillo en postura de meditación" class="w-full h-full object-cover">
+                        </div>
+                        <div class="aspect-[3/4] rounded-2xl overflow-hidden shadow-lg border border-oaxaca-wood/10">
+                            <img src="assets/workshop/karina-cierre-grupo.jpg" alt="Práctica en comunidad en Maka Yoga" class="w-full h-full object-cover">
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Back to Workshops list button at bottom -->
+                <div class="text-center mt-10">
+                    <button data-link="workshops" class="text-oaxaca-clay hover:text-oaxaca-wood underline decoration-wavy underline-offset-4 font-medium text-lg" data-i18n="ws_back_to_list">
+                        &larr; Volver a Talleres y Eventos
+                    </button>
+                </div>
+            </div>
+        </section>
+    </div>
+
+    <!-- ================= VISTA: TALLER - AGATA ================= -->
+    <div id="page-workshop-agata" class="hidden pt-24 min-h-screen bg-oaxaca-cream/30">
+        <section class="py-12 px-4 sm:px-6 lg:px-8">
+            <div class="max-w-7xl mx-auto">
+                <div class="mb-8">
+                    <button data-link="workshops" class="text-oaxaca-clay hover:text-oaxaca-wood underline decoration-wavy underline-offset-4 font-medium text-lg" data-i18n="ws_back_to_list">
+                        &larr; Volver a Talleres y Eventos
+                    </button>
                 </div>
 
                 <!-- Agata's Section -->
@@ -1532,10 +1780,10 @@
                     </div>
                 </div>
 
-                <!-- Back to top / home button at bottom -->
+                <!-- Back to Workshops list button at bottom -->
                 <div class="text-center mt-10">
-                    <button data-link="home" class="text-oaxaca-clay hover:text-oaxaca-wood underline decoration-wavy underline-offset-4 font-medium text-lg" data-i18n="ws_back">
-                        &larr; Volver al inicio
+                    <button data-link="workshops" class="text-oaxaca-clay hover:text-oaxaca-wood underline decoration-wavy underline-offset-4 font-medium text-lg" data-i18n="ws_back_to_list">
+                        &larr; Volver a Talleres y Eventos
                     </button>
                 </div>
             </div>
