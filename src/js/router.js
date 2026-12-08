@@ -1,7 +1,7 @@
 const VALID_PAGES = [
     'home',
     'workshops',
-    'workshop-cierre-ano',
+    'workshop-cierre',
     'workshop-agata',
     'space',
     'vision',
