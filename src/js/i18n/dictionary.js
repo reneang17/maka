@@ -281,8 +281,8 @@ export const translations = {
         en: "In this special class, we want to give thanks for this year of practice, seeking greater integration through a moderate asana session."
     },
     "ws_karina_expect_p2": {
-        es: "Para Karina, el yoga no es una religión ni un examen de pureza ni de posturas perfectas. Es una práctica para cuerpos reales y vidas reales: mover la espalda, calmar la mente, respirar mejor y soltar el cansancio acumulado sin juicios.",
-        en: "For Karina, yoga is neither a religion nor a purity test of perfect postures. It is a practice for real bodies and real lives: moving the spine, calming the mind, breathing better, and releasing accumulated fatigue without judgment."
+        es: "Para Karina, el yoga no es una religión ni un examen de pureza ni de posturas perfectas. Es una práctica para cuerpos reales y vidas reales: abrir el pecho, mover y relajar la espalda, calmar la mente, respirar mejor y soltar el cansancio acumulado sin juicios.",
+        en: "For Karina, yoga is neither a religion nor a purity test of perfect postures. It is a practice for real bodies and real lives: opening the chest, moving and relaxing the back, calming the mind, breathing better, and releasing accumulated fatigue without judgment."
     },
     "ws_karina_expect_p3": {
         es: "Nos regalamos una pausa consciente antes de cerrar el año para recordar lo que importa y volver a lo esencial: respirar, sentir y darnos permiso de comenzar lo que viene con más ligereza.",
